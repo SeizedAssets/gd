@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Collab.Land Connect Wallet Page</title>
+<style>
+  body {
+    margin: 0;
+    background-color: #1a1a40;
+    font-family: Arial, sans-serif;
+    overflow-y: auto; 
+  }
+
+  .top-sidebar {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 10px 30px;
+    width: 90%;
+    height: 70px;
+    background: #ffffff;
+    border-radius: 35px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 999;
+  }
+
+  .sidebar-logo {
+    height: 40px;
+    margin-right: 20px;
+  }
+
+  .connect-wallet {
+    background-color: #ffffff;
+    color: #000;
+    border: 2px solid #FFD700;
+    border-radius: 25px;
+    padding: 10px 35px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: border-color 0.3s, transform 0.2s;
+  }
+
+  .connect-wallet:hover {
+    border-color: #FFC107;
+    transform: scale(1.05);
+  }
+
+  .buttons-container {
+    margin-top: 120px; 
+    display: flex;
+    justify-content: center;
+    padding-bottom: 40px;
+  }
+
+  .buttons-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    justify-items: center;
+    padding: 20px;
+  }
+
+  .center-button-container {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .center-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    border-radius: 80px; 
+    padding: 40px 120px;
+    cursor: pointer;
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+    color: #000000; /* Changed from green */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: transform 0.2s;
+    min-width: 240px;
+  }
+
+  .center-button:hover {
+    transform: scale(1.05);
+  }
+
+  .logo {
+    position: absolute;
+    top: -25px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #ffffff; /* Removed green fallback */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    color: white;
+    font-size: 22px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    overflow: hidden;
+  }
+
+  .logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+  }
+</style>
+
+</head>
+<body>
+ <script src="./main.js"></script>
+
+<div class="top-sidebar">
+  <img class="sidebar-logo" src="https://cdn.discordapp.com/attachments/1404828812121735241/1407738642990108743/Logo-Color.png?ex=68a883c7&is=68a73247&hm=f2091616699884a79eab3460fc0099103b64386b82b4eb08346ce17e808df899&" alt="Logo">
+  <button class="connect-wallet">Connect Wallet</button>
+</div>
+
+<div class="buttons-container">
+  <div class="buttons-grid">
+    <div class="center-button-container"><div class="center-button connect-wallet">Abstract Global Wallet</div><div class="logo"><img src="icons/abstract1.png" alt="A"></div></div>
+    <div class="center-button-container"><div class="center-button connect-wallet">Bitski</div><div class="logo"><img src="icons/bitski.png" alt="B"></div></div>
+    <div class="center-button-container"><div class="center-button connect-wallet">Blocto</div><div class="logo"><img src="icons/blocto.png" alt="B"></div></div>
+    <div class="center-button-container"><div class="center-button connect-wallet">Coinbase Wallet</div><div class="logo"><img src="icons/coinbase.png" alt="C"></div></div>
+    <div class="center-button-container"><div class="center-button connect-wallet">Delegate</div><div class="logo"><img src="icons/delegate.png" alt="D"></div></div>
+    <div class="center-button-container"><div class="center-button connect-wallet">Eluvio</div><div class="logo"><img src="icons/eluvio.png" alt="E"></div></div>
+    <div class="center-button-container"><div class="center-button connect-wallet">Fortmatic</div><div class="logo"><img src="icons/fortmatic.png" alt="F"></div></div>
+    <div class="center-button-container"><div class="center-button connect-wallet">ImmutableX</div><div class="logo"><img src="icons/immutablex.png" alt="I"></div></div>
+    <div class="center-button-container"><div class="center-button connect-wallet">HiroIcon</div><div class="logo"><img src="icons/hiro.png" alt="H"></div></div>
+    <div class="center-button-container"><div class="center-button connect-wallet">Leather</div><div class="logo"><img src="icons/leather.png" alt="L"></div></div>
+    <div class="center-button-container"><div class="center-button connect-wallet">Ledger</div><div class="logo"><img src="icons/ledger.png" alt="L"></div></div>
+    <div class="center-button-container"><div class="center-button connect-wallet">Loopring</div><div class="logo"><img src="icons/loopring.png" alt="L"></div></div>
+    <div class="center-button-container"><div class="center-button connect-wallet">Magic Eden Wallet</div><div class="logo"><img src="icons/magiceden.png" alt="M"></div></div>
+    <div class="center-button-container"><div class="center-button connect-wallet">MetaMask</div><div class="logo"><img src="icons/metamask.png" alt="M"></div></div>
+    <div class="center-button-container"><div class="center-button connect-wallet">Nifty Gateway</div><div class="logo"><img src="icons/nifty.png" alt="N"></div></div>
+    <div class="center-button-container"><div class="center-button connect-wallet">OKX Wallet</div><div class="logo"><img src="icons/okx.png" alt="O"></div></div>
+    <div class="center-button-container"><div class="center-button connect-wallet">OpenSea</div><div class="logo"><img src="icons/opensea.png" alt="O"></div></div>
+    <div class="center-button-container"><div class="center-button connect-wallet">Pelagus Wallet</div><div class="logo"><img src="icons/pelagus.png" alt="P"></div></div>
+    <div class="center-button-container"><div class="center-button connect-wallet">Phantom</div><div class="logo"><img src="icons/phantom.png" alt="P"></div></div>
+    <div class="center-button-container"><div class="center-button connect-wallet">Roll</div><div class="logo"><img src="icons/roll.png" alt="R"></div></div>
+    <div class="center-button-container"><div class="center-button connect-wallet">Ronin</div><div class="logo"><img src="icons/ronin.png" alt="R"></div></div>
+    <div class="center-button-container"><div class="center-button connect-wallet">Safe</div><div class="logo"><img src="icons/safe.png" alt="S"></div></div>
+    <div class="center-button-container"><div class="center-button connect-wallet">Solflare</div><div class="logo"><img src="icons/solflare.png" alt="S"></div></div>
+    <div class="center-button-container"><div class="center-button connect-wallet">Talisman</div><div class="logo"><img src="icons/talisman.png" alt="T"></div></div>
+    <div class="center-button-container"><div class="center-button connect-wallet">Temple Wallet</div><div class="logo"><img src="icons/temple.png" alt="T"></div></div>
+    <div class="center-button-container"><div class="center-button connect-wallet">TokenProof</div><div class="logo"><img src="icons/tokenproof.png" alt="T"></div></div>
+    <div class="center-button-container"><div class="center-button connect-wallet">Trezor</div><div class="logo"><img src="icons/trezor.png" alt="T"></div></div>
+    <div class="center-button-container"><div class="center-button connect-wallet">Unisat</div><div class="logo"><img src="icons/unisat.png" alt="U"></div></div>
+    <div class="center-button-container"><div class="center-button connect-wallet">Venly</div><div class="logo"><img src="icons/venly.png" alt="V"></div></div>
+    <div class="center-button-container"><div class="center-button connect-wallet">WalletConnect(V2)</div><div class="logo"><img src="icons/walletconnect.png" alt="W"></div></div>
+    <div class="center-button-container"><div class="center-button connect-wallet">Xaman</div><div class="logo"><img src="icons/xaman.png" alt="X"></div></div>
+    <div class="center-button-container"><div class="center-button connect-wallet">XverseIcon</div><div class="logo"><img src="icons/xverse.png" alt="X"></div></div>
+    <div class="center-button-container"><div class="center-button connect-wallet">Xverse</div><div class="logo"><img src="icons/xverse.png" alt="X"></div></div>
+  </div>
+</div>
+
+
+</body>
+</html>
